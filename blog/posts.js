@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "microsoft-store-rat-attack-security",
+    title: "Your Microsoft Store Apps Aren't Safe: The RAT in the Room",
+    date: "2026-11-29",
+    readTime: "5 min read",
+    category: "Security Hardening",
+    excerpt: "Even your trusted app stores can hide malware. A recent attack leveraging a Microsoft Store app delivered a Remote Access Trojan, exposing a critical vulnerability. SkyCore Solutions helps Montreal businesses harden their defenses.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/39481188/pexels-photo-39481188.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "firewall-isnt-enough-montreal-smb-security-myths",
     title: "Your Firewall Isn't Enough: Three Dangerous Security Myths Threatening Montreal SMBs",
     date: "2026-11-27",
