@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "cve-2026-97631-uefi-flaw-montreal-smbs",
+    title: "An 18-Year-Old UEFI Flaw Just Proved Your Perimeter Security Is a Joke",
+    date: "2026-12-02",
+    readTime: "5 min read",
+    category: "Security Hardening",
+    excerpt: "Google and Anthropic AI found a critical 18-year-old UEFI flaw bypassing Secure Boot. Here is what Montreal businesses must do now.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/1181354/pexels-photo-1181354.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "microsoft-store-rat-attack-security",
     title: "Your Microsoft Store Apps Aren't Safe: The RAT in the Room",
     date: "2026-11-29",

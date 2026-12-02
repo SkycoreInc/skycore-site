@@ -13,6 +13,36 @@
     </image>
 
     <item>
+      <title>An 18-Year-Old UEFI Flaw Just Proved Your Perimeter Security Is a Joke</title>
+      <link>https://skycoresolutions.com/blog/cve-2026-97631-uefi-flaw-montreal-smbs.html</link>
+      <guid isPermaLink="true">https://skycoresolutions.com/blog/cve-2026-97631-uefi-flaw-montreal-smbs.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Your perimeter security is completely useless against a threat hiding inside your motherboard.
+
+Hackers don't need to break down your firewall anymore. They are exploiting an 18-year-old UEFI vulnerability to bypass Secure Boot entirely. 
+
+Google and Anthropic AI just exposed this massive firmware blind spot. 
+
+Here's what every Montreal SMB needs to know:
+
+🔴 The Blind Spot: This critical flaw lives below your operating system, meaning traditional antivirus and EDR tools can't even see it.
+🟠 The Bypass: Attackers are using it to subvert Secure Boot, establishing persistence before your OS even loads up.
+⚠️ The Reality: Old hardware and "set-and-forget" IT setups are now active liabilities for your business data.
+🔐 The Defense: You need rigorous firmware audits, verified vendor patches, and strict hardware lifecycle management.
+🛡️ The Action: Modern security hardening requires looking past the perimeter and securing the boot process from the metal up.
+
+Perimeter security is no longer enough when the threat lives at the hardware level. If your IT strategy doesn't account for firmware integrity, your entire network is operating on borrowed time.
+
+Read our latest breakdown to find out what Montreal businesses must do right now: https://skycoresolutions.com/blog/cve-2026-97631-uefi-flaw-montreal-smbs.html
+
+#CyberSecurity #InformationSecurity #UEFI #SecureBoot #CloudMigration #SecurityHardening #MontrealIT #TechNews #SMBProtection #ITConsulting #SkyCoreSolutions #Infosec #VulnerabilityManagement #InfrastructureRevamp #BusinessContinuity #ITSupportMontreal
+
+🔗 Read the full article: https://skycoresolutions.com/blog/cve-2026-97631-uefi-flaw-montreal-smbs.html</description>
+      <category>Security Hardening</category>
+      <media:content url="https://images.pexels.com/photos/1181354/pexels-photo-1181354.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;fit=crop&amp;h=450" medium="image"/>
+    </item>
+
+    <item>
       <title>Your Microsoft Store Apps Aren't Safe: The RAT in the Room</title>
       <link>https://skycoresolutions.com/blog/microsoft-store-rat-attack-security.html</link>
       <guid isPermaLink="true">https://skycoresolutions.com/blog/microsoft-store-rat-attack-security.html</guid>
