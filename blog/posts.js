@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "jetbrains-teamcity-flaw-montreal-infrastructure-revamp",
+    title: "Your Build Server Just Got Hijacked: CVE-2026-136858 and the Reality of CI/CD Risk",
+    date: "2026-12-05",
+    readTime: "5 min read",
+    category: "Security Hardening",
+    excerpt: "Attackers are actively exploiting CVE-2026-136858 in JetBrains TeamCity. Here is how to secure your development pipeline before it's too late.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/1181320/pexels-photo-1181320.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "doordash-ai-attack-montreal-smb-lessons",
     title: "DoorDash Got Hacked by AI. Your Montreal Business Is Next.",
     date: "2026-03-30",
