@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "apereo-cas-mfa-theft-montreal-smb-risk",
+    title: "Hackers Are Using LLMs to Steal MFA Secrets: Is Your Montreal Network Next?",
+    date: "2026-12-07",
+    readTime: "4 min read",
+    category: "Security Hardening",
+    excerpt: "Attackers are using large language models to automate multi-factor authentication theft. Here is what Montreal businesses must do now.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/3803517/pexels-photo-3803517.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "jetbrains-teamcity-flaw-montreal-infrastructure-revamp",
     title: "Your Build Server Just Got Hijacked: CVE-2026-136858 and the Reality of CI/CD Risk",
     date: "2026-12-05",

@@ -13,6 +13,33 @@
     </image>
 
     <item>
+      <title>Hackers Are Using LLMs to Steal MFA Secrets: Is Your Montreal Network Next?</title>
+      <link>https://skycoresolutions.com/blog/apereo-cas-mfa-theft-montreal-smb-risk.html</link>
+      <guid isPermaLink="true">https://skycoresolutions.com/blog/apereo-cas-mfa-theft-montreal-smb-risk.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Your multi-factor authentication is no longer enough to keep determined attackers out of your network.
+
+Cybercriminals are now weaponizing large language models to automate sophisticated MFA theft at scale.
+Traditional security perimeters simply cannot keep pace with AI-driven social engineering and credential harvesting.
+Here is what every Montreal SMB needs to know:
+
+🔴 AI Automation: Hackers use LLMs to scale phishing campaigns that bypass standard user awareness training.
+⚠️ Authentication Flaws: Vulnerabilities in identity management systems are being exploited faster than patches can be applied.
+🔐 Behavioral Blind Spots: Static MFA prompts fail when attackers successfully mimic legitimate user sessions.
+🛡️ Security Hardening: Advanced threat detection must be integrated across your entire access control framework.
+
+Waiting for an incident to test your defenses is a luxury your business cannot afford in today's threat landscape. Proactive infrastructure hardening is the only way to ensure your Montreal operations remain resilient against automated attacks.
+
+Read the full article to protect your network: https://skycoresolutions.com/blog/apereo-cas-mfa-theft-montreal-smb-risk.html
+
+#CyberSecurity #CloudMigration #ITConsulting #MontrealBusiness #InformationSecurity #SecurityHardening #MFA #SMBTech #NetworkSecurity #ITSupport #CloudSecurity #TechNews #MontrealIT #RiskManagement #DataProtection #BusinessContinuity #SkyCoreSolutions
+
+🔗 Read the full article: https://skycoresolutions.com/blog/apereo-cas-mfa-theft-montreal-smb-risk.html</description>
+      <category>Security Hardening</category>
+      <media:content url="https://images.pexels.com/photos/3803517/pexels-photo-3803517.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;fit=crop&amp;h=450" medium="image"/>
+    </item>
+
+    <item>
       <title>Your Build Server Just Got Hijacked: CVE-2026-136858 and the Reality of CI/CD Risk</title>
       <link>https://skycoresolutions.com/blog/jetbrains-teamcity-flaw-montreal-infrastructure-revamp.html</link>
       <guid isPermaLink="true">https://skycoresolutions.com/blog/jetbrains-teamcity-flaw-montreal-infrastructure-revamp.html</guid>
