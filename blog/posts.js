@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "hashicorp-breach-cloud-infrastructure-montreal",
+    title: "When HashiCorp Falls: Why Your Cloud Setup Is Next",
+    date: "2026-12-10",
+    readTime: "5 min read",
+    category: "Security Hardening",
+    excerpt: "HashiCorp's recent cloud breach should terrify local executives. Here is how to audit your hybrid setup before attackers reach your core data.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "apereo-cas-mfa-theft-montreal-smb-risk",
     title: "Hackers Are Using LLMs to Steal MFA Secrets: Is Your Montreal Network Next?",
     date: "2026-12-07",
