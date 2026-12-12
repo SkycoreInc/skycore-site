@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "cve-2026-145705-iis2bleed-montreal-smb-risk",
+    title: "CVE-2026-145705 Is Probing Your IIS Servers Right Now: What Montreal SMBs Must Do",
+    date: "2026-12-12",
+    readTime: "4 min read",
+    category: "Security Hardening",
+    excerpt: "Attackers are actively probing the IIS2Bleed flaw on over 3,200 servers. Here is how Montreal businesses can defend their perimeter.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "hashicorp-breach-cloud-infrastructure-montreal",
     title: "When HashiCorp Falls: Why Your Cloud Setup Is Next",
     date: "2026-12-10",

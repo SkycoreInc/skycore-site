@@ -13,6 +13,36 @@
     </image>
 
     <item>
+      <title>CVE-2026-145705 Is Probing Your IIS Servers Right Now: What Montreal SMBs Must Do</title>
+      <link>https://skycoresolutions.com/blog/cve-2026-145705-iis2bleed-montreal-smb-risk.html</link>
+      <guid isPermaLink="true">https://skycoresolutions.com/blog/cve-2026-145705-iis2bleed-montreal-smb-risk.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Over 3,200 servers are being actively probed for a critical flaw right now, and yours could be next.
+
+Attackers are hunting for the IIS2Bleed vulnerability across local networks.
+Waiting for a routine maintenance window is no longer a viable defense strategy.
+Your perimeter security needs immediate verification before an incident occurs.
+
+Here is what every Montreal SMB needs to know:
+
+🔴 **Active probing:** Threat actors are scanning Montreal IP ranges for unpatched IIS servers around the clock.
+⚠️ **The IIS2Bleed flaw:** This vulnerability bypasses standard perimeter defenses if your environment remains unpatched.
+🔐 **Immediate hardening:** You need to audit your web server configurations and apply vendor patches immediately.
+🛡️ **Proactive defense:** Log monitoring and intrusion detection must be prioritized to catch reconnaissance attempts early.
+☁️ **Infrastructure review:** Consider migrating legacy workloads to modern, cloud-managed environments to shrink your attack surface.
+
+Ignoring active exploits is the fastest way to invite a costly ransomware event into your operations. Securing your perimeter today protects your bottom line tomorrow.
+
+Read our full breakdown on how to protect your business and secure your IIS servers: https://skycoresolutions.com/blog/cve-2026-145705-iis2bleed-montreal-smb-risk.html
+
+#CyberSecurity #MontrealIT #InformationSecurity #SMBTech #ITSupportMontreal #CloudMigration #SecurityHardening #IIS #VulnerabilityManagement #TechNews #BusinessContinuity #ITConsulting #CyberDefense #NetworkSecurity #SkyCoreSolutions
+
+🔗 Read the full article: https://skycoresolutions.com/blog/cve-2026-145705-iis2bleed-montreal-smb-risk.html</description>
+      <category>Security Hardening</category>
+      <media:content url="https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;fit=crop&amp;h=450" medium="image"/>
+    </item>
+
+    <item>
       <title>When HashiCorp Falls: Why Your Cloud Setup Is Next</title>
       <link>https://skycoresolutions.com/blog/hashicorp-breach-cloud-infrastructure-montreal.html</link>
       <guid isPermaLink="true">https://skycoresolutions.com/blog/hashicorp-breach-cloud-infrastructure-montreal.html</guid>
