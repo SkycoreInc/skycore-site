@@ -13,6 +13,33 @@
     </image>
 
     <item>
+      <title>When HashiCorp Goes Dark: The Brutal Reality of Cloud Reliance</title>
+      <link>https://skycoresolutions.com/blog/hashicorp-terraform-breach-montreal-cloud.html</link>
+      <guid isPermaLink="true">https://skycoresolutions.com/blog/hashicorp-terraform-breach-montreal-cloud.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Your entire infrastructure can go dark overnight—even when you outsource to the biggest names in tech.
+
+The recent HashiCorp HCP Terraform breach exposed critical vulnerabilities and left enterprise services completely offline.
+When cloud giants stumble, your local operations take the direct hit.
+Here is what every Montreal enterprise needs to learn from this disaster:
+
+🔴 **False security:** Assuming third-party cloud providers have your risk management fully covered is a dangerous gamble.
+⚠️ **Zero visibility:** When upstream services experience downtime, your internal teams are left flying completely blind.
+🔐 **Credential exposure:** Stored secrets and API keys are primary targets during a breach, demanding stricter rotation policies.
+🛡️ **Defense-in-depth:** Relying on a single vendor for critical infrastructure creation creates an unacceptable single point of failure.
+
+Incidents like this prove that cloud convenience must never replace rigorous internal security protocols. You need a resilient strategy that assumes breaches will happen and prepares your systems to survive them.
+
+Read our full analysis to protect your Montreal business: https://skycoresolutions.com/blog/hashicorp-terraform-breach-montreal-cloud.html
+
+#CloudSecurity #CyberSecurity #HashiCorp #Terraform #CloudMigration #ITConsulting #MontrealIT #InformationSecurity #SecOps #DevOps #EnterpriseSecurity #Infosec #CloudComputing #ITInfrastructure #SkyCoreSolutions #TechNews #RiskManagement
+
+🔗 Read the full article: https://skycoresolutions.com/blog/hashicorp-terraform-breach-montreal-cloud.html</description>
+      <category>Security Hardening</category>
+      <media:content url="https://images.pexels.com/photos/17489157/pexels-photo-17489157.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;fit=crop&amp;h=450" medium="image"/>
+    </item>
+
+    <item>
       <title>CVE-2026-145705 Is Probing Your IIS Servers Right Now: What Montreal SMBs Must Do</title>
       <link>https://skycoresolutions.com/blog/cve-2026-145705-iis2bleed-montreal-smb-risk.html</link>
       <guid isPermaLink="true">https://skycoresolutions.com/blog/cve-2026-145705-iis2bleed-montreal-smb-risk.html</guid>

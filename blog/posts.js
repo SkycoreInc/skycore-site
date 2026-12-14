@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "hashicorp-terraform-breach-montreal-cloud",
+    title: "When HashiCorp Goes Dark: The Brutal Reality of Cloud Reliance",
+    date: "2026-12-14",
+    readTime: "4 min read",
+    category: "Security Hardening",
+    excerpt: "HashiCorp's recent HCP Terraform breach left services offline and customers exposed. Here is what your Montreal enterprise must learn from it.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/17489157/pexels-photo-17489157.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "cve-2026-145705-iis2bleed-montreal-smb-risk",
     title: "CVE-2026-145705 Is Probing Your IIS Servers Right Now: What Montreal SMBs Must Do",
     date: "2026-12-12",
