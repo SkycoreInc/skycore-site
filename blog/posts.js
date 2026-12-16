@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "allstate-ai-cyberattacks-montreal-it",
+    title: "Allstate Just Got Hit by AI-Driven Cyberattacks. Is Your Montreal Business Next?",
+    date: "2026-12-16",
+    readTime: "4 min read",
+    category: "Security Hardening",
+    excerpt: "Allstate blamed AI-driven cyberattacks for a massive tech outage. Discover how SkyCore Solutions helps Montreal businesses lock down infrastructure.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/5380669/pexels-photo-5380669.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "hashicorp-terraform-breach-montreal-cloud",
     title: "When HashiCorp Goes Dark: The Brutal Reality of Cloud Reliance",
     date: "2026-12-14",
