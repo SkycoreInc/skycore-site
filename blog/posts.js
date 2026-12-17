@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "php-flaws-montreal-it-infrastructure-risk",
+    title: "Two Decades of Ignored Code: Why Your Server Patch Schedule is a Ticking Bomb",
+    date: "2026-12-17",
+    readTime: "4 min read",
+    category: "Security Hardening",
+    excerpt: "PHP patched critical flaws dating back to 2003 and 2005. Are your Montreal servers still exposing decades-old entry points to attackers?",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/5354506/pexels-photo-5354506.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "allstate-ai-cyberattacks-montreal-it",
     title: "Allstate Just Got Hit by AI-Driven Cyberattacks. Is Your Montreal Business Next?",
     date: "2026-12-16",
