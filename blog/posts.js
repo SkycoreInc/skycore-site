@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "quest-diagnostics-breach-montreal-smb-lessons",
+    title: "When 2.45 Million Records Vanish: Why Your SMB Is Next on the Hit List",
+    date: "2026-12-19",
+    readTime: "4 min read",
+    category: "Security Hardening",
+    excerpt: "Clinical giant Quest Diagnostics just exposed 2.45 million patient records. Are your defenses ready to stop the next wave of AI-driven breaches?",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/5380666/pexels-photo-5380666.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "php-flaws-montreal-it-infrastructure-risk",
     title: "Two Decades of Ignored Code: Why Your Server Patch Schedule is a Ticking Bomb",
     date: "2026-12-17",
