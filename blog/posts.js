@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "ivanti-breach-microsoft-365-security-montreal",
+    title: "When Ivanti Goes Dark: Why Your Microsoft 365 Credentials Are Sitting Ducks",
+    date: "2026-12-21",
+    readTime: "5 min read",
+    category: "Security Hardening",
+    excerpt: "Ivanti's recent cloud ITSM shutdown exposes how stolen credentials compromise Microsoft 365. Protect your Montreal business today.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/4724367/pexels-photo-4724367.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "quest-diagnostics-breach-montreal-smb-lessons",
     title: "When 2.45 Million Records Vanish: Why Your SMB Is Next on the Hit List",
     date: "2026-12-19",
