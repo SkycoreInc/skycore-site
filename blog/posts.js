@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "ai-powered-cyberattacks-montreal-smb-defense",
+    title: "AI Hackers Don’t Care That You’re a Montreal SMB. Here’s Your Counter-Strike.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Security Hardening",
+    excerpt: "Cloudflare reports a 3,000% surge in cyberattack calls as AI hacking takes off. Protect your Montreal business with zero trust security.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/5380595/pexels-photo-5380595.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "ivanti-breach-microsoft-365-security-montreal",
     title: "When Ivanti Goes Dark: Why Your Microsoft 365 Credentials Are Sitting Ducks",
     date: "2026-12-21",
