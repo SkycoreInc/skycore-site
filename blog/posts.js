@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "ai-attack-tools-tech-debt-montreal",
+    title: "AI Attack Tools Are Writing Exploit Chains While You Ignore Your Tech Debt",
+    date: "2026-12-25",
+    readTime: "5 min read",
+    category: "Security Hardening",
+    excerpt: "AI-powered cyberattack platforms are exploiting tech debt at machine speed. Here is what Montreal businesses must do now.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/1181324/pexels-photo-1181324.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "ai-powered-cyberattacks-montreal-smb-defense",
     title: "AI Hackers Don’t Care That You’re a Montreal SMB. Here’s Your Counter-Strike.",
     date: "2026-12-23",
