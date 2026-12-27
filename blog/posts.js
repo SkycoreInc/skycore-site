@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "coinbase-christmas-exploit-montreal-it-security",
+    title: "Coinbase Lost $80 Million on Christmas Day. Your Local Network Is Next.",
+    date: "2026-12-27",
+    readTime: "4 min read",
+    category: "Security Hardening",
+    excerpt: "While everyone unwrapped presents, hackers drained $80M from Coinbase. Learn what this means for your Montreal business security.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/5935794/pexels-photo-5935794.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "ai-attack-tools-tech-debt-montreal",
     title: "AI Attack Tools Are Writing Exploit Chains While You Ignore Your Tech Debt",
     date: "2026-12-25",
