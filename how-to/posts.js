@@ -3,6 +3,18 @@
 // The scheduled generator appends here — see scripts/generate_howto.py
 window.SKYCORE_HOWTO = [
   {
+    slug: "set-up-microsoft-copilot-harness-multi-model-agents",
+    title: "How to Set Up Microsoft Copilot Harness Multi-Model Agentic Work",
+    date: "2026-12-28",
+    readTime: "12 min read",
+    category: "Infrastructure Revamp",
+    difficulty: "Intermediate",
+    timeEstimate: "1.5 hours",
+    keyword: "how to set up Microsoft Copilot harness multi-model agentic work",
+    excerpt: "Discover how to set up Microsoft Copilot harness multi-model agentic work using Azure AI Foundry Agent Service to streamline SMB operations securely.",
+    image: "https://images.pexels.com/photos/17489153/pexels-photo-17489153.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "azure-cobalt-200-vms-ai-smb-setup",
     title: "SkyCore Guide: Set Up Azure Cobalt 200 VMs for AI Workloads in SMBs",
     date: "2026-11-28",
