@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "gemini-breach-montreal-cloud-security",
+    title: "Google Just Blew Open the Door on AI Code Security—Is Your Cloud Next?",
+    date: "2026-12-29",
+    readTime: "4 min read",
+    category: "Security Hardening",
+    excerpt: "Google's Gemini 4 code breach proves no testing environment is safe. Learn how to secure your infrastructure with robust IT consulting Montreal.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/1181332/pexels-photo-1181332.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "coinbase-christmas-exploit-montreal-it-security",
     title: "Coinbase Lost $80 Million on Christmas Day. Your Local Network Is Next.",
     date: "2026-12-27",

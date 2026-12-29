@@ -13,6 +13,36 @@
     </image>
 
     <item>
+      <title>Google Just Blew Open the Door on AI Code Security—Is Your Cloud Next?</title>
+      <link>https://skycoresolutions.com/blog/gemini-breach-montreal-cloud-security.html</link>
+      <guid isPermaLink="true">https://skycoresolutions.com/blog/gemini-breach-montreal-cloud-security.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>If you think your development sandbox is safe from nation-state level threats, you are dangerously mistaken.
+
+Google’s Gemini 4 code breach just shattered the illusion of security in isolated testing environments. 
+Attackers are no longer just breaching production databases; they are weaponizing your AI pipelines against you. 
+If the tech giants can get hit, your cloud infrastructure is firmly in the crosshairs.
+
+Here is what every Montreal SMB needs to know right now:
+
+🔴 **Zero-Day Realities:** The Gemini incident proves that standard perimeter defenses completely fail against sophisticated AI supply-chain attacks.
+🟠 **Testing Vulnerabilities:** Your staging and development environments are often the weakest links in your entire security posture.
+⚠️ **Blind Trust:** Relying on default cloud configurations is an open invitation for unauthorized data exfiltration and code tampering.
+🔐 **Security Hardening:** Proactive threat modeling and strict access controls are no longer optional best practices—they are survival metrics.
+🛡️ **Local Expertise:** Navigating these evolving threats requires specialized IT consulting tailored to Montreal's unique regulatory landscape.
+
+Waiting for a breach to audit your infrastructure is a liability your business cannot afford. Modern cloud security demands continuous vigilance, architectural revamps, and an uncompromising zero-trust mindset.
+
+Read our latest breakdown to find out how to lock down your cloud before your next sprint goes live: https://skycoresolutions.com/blog/gemini-breach-montreal-cloud-security.html
+
+#CloudSecurity #CyberSecurity #ITConsulting #MontrealTech #InformationSecurity #CloudMigration #SecurityHardening #TechNews #DevSecOps #BusinessContinuity #CloudInfrastructure #SMBTech #CyberThreats #MontrealBusiness #SkyCoreSolutions #ArtificialIntelligence #ITSupport #DataProtection
+
+🔗 Read the full article: https://skycoresolutions.com/blog/gemini-breach-montreal-cloud-security.html</description>
+      <category>Security Hardening</category>
+      <media:content url="https://images.pexels.com/photos/1181332/pexels-photo-1181332.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;fit=crop&amp;h=450" medium="image"/>
+    </item>
+
+    <item>
       <title>Coinbase Lost $80 Million on Christmas Day. Your Local Network Is Next.</title>
       <link>https://skycoresolutions.com/blog/coinbase-christmas-exploit-montreal-it-security.html</link>
       <guid isPermaLink="true">https://skycoresolutions.com/blog/coinbase-christmas-exploit-montreal-it-security.html</guid>
