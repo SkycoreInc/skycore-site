@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "github-actions-breach-montreal-devops-security",
+    title: "When GitHub Actions Fails: The CI/CD Blind Spot Costing Companies Millions",
+    date: "2026-12-31",
+    readTime: "4 min read",
+    category: "Infrastructure Revamp",
+    excerpt: "A recent GitHub Actions flaw exposed CI/CD pipelines worldwide. Find out how SkyCore Solutions helps Montreal businesses lock down their DevOps workflows.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/10725897/pexels-photo-10725897.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "gemini-breach-montreal-cloud-security",
     title: "Google Just Blew Open the Door on AI Code Security—Is Your Cloud Next?",
     date: "2026-12-29",

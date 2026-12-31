@@ -13,6 +13,36 @@
     </image>
 
     <item>
+      <title>When GitHub Actions Fails: The CI/CD Blind Spot Costing Companies Millions</title>
+      <link>https://skycoresolutions.com/blog/github-actions-breach-montreal-devops-security.html</link>
+      <guid isPermaLink="true">https://skycoresolutions.com/blog/github-actions-breach-montreal-devops-security.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Your CI/CD pipeline is likely your company's biggest blind spot.
+
+Developers trust GitHub Actions to ship code fast.
+Attackers exploit those same workflows to steal secrets and plant malware.
+A recent global flaw proved that standard DevOps security is no longer enough.
+
+Here's what every Montreal SMB needs to know:
+
+🔴 **Silent breaches**: Vulnerable runners give attackers backdoor access to your entire production environment without triggering alarms.
+⚠️ **Credential leakage**: Hardcoded API keys and unencrypted environment variables are sitting ducks in automated build scripts.
+🔐 **Supply chain risk**: A single compromised third-party GitHub Action can poison every piece of software you push to the cloud.
+🛡️ **Hardened workflows**: True security requires strict permission boundaries, secret scanning, and isolated runner architecture.
+☁️ **Infrastructure revamp**: Protecting your code pipeline is now a core requirement of modern cloud migration and IT resilience.
+
+Ignoring your DevOps security isn't just an IT oversight—it's an open invitation to a catastrophic data breach. SkyCore Solutions helps Montreal businesses lock down their pipelines before an incident happens, not after.
+
+Read the full article to secure your development workflows: https://skycoresolutions.com/blog/github-actions-breach-montreal-devops-security.html
+
+#DevOps #CyberSecurity #CloudSecurity #GitHubActions #MontrealIT #ITConsulting #CloudMigration #Infrastructure #InformationSecurity #SoftwareEngineering #TechNews #BusinessContinuity #DataProtection #SkyCoreSolutions #DevSecOps #MontrealBusiness #ITSupport #CodeSecurity
+
+🔗 Read the full article: https://skycoresolutions.com/blog/github-actions-breach-montreal-devops-security.html</description>
+      <category>Infrastructure Revamp</category>
+      <media:content url="https://images.pexels.com/photos/10725897/pexels-photo-10725897.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;fit=crop&amp;h=450" medium="image"/>
+    </item>
+
+    <item>
       <title>Google Just Blew Open the Door on AI Code Security—Is Your Cloud Next?</title>
       <link>https://skycoresolutions.com/blog/gemini-breach-montreal-cloud-security.html</link>
       <guid isPermaLink="true">https://skycoresolutions.com/blog/gemini-breach-montreal-cloud-security.html</guid>
