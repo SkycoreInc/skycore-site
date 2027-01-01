@@ -3,6 +3,16 @@
 // The scheduled generator appends here every 2 days — see GENERATOR_PROMPT.md.
 window.SKYCORE_POSTS = [
   {
+    slug: "foxit-breach-montreal-snb-security",
+    title: "The Foxit Breach Proves Your SSO Is a Giant Target",
+    date: "2027-01-05",
+    readTime: "5 min read",
+    category: "Security Hardening",
+    excerpt: "Attackers just exploited a cross-tenant authorization flaw in Foxit. Here is why your single sign-on setup is next.",
+    tint: "from-sky to-cyan",
+    image: "https://images.pexels.com/photos/1181335/pexels-photo-1181335.jpeg?auto=compress&cs=tinysrgb&w=800&fit=crop&h=450"
+  },
+  {
     slug: "github-actions-breach-montreal-devops-security",
     title: "When GitHub Actions Fails: The CI/CD Blind Spot Costing Companies Millions",
     date: "2026-12-31",

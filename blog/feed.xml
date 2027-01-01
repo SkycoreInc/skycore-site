@@ -13,6 +13,31 @@
     </image>
 
     <item>
+      <title>The Foxit Breach Proves Your SSO Is a Giant Target</title>
+      <link>https://skycoresolutions.com/blog/foxit-breach-montreal-snb-security.html</link>
+      <guid isPermaLink="true">https://skycoresolutions.com/blog/foxit-breach-montreal-snb-security.html</guid>
+      <pubDate>Tue, 05 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Convenience is the greatest vulnerability in modern enterprise security.
+
+Attackers just weaponized a cross-tenant authorization flaw in Foxit to breach networks. If you assume your single sign-on setup is immune simply because you use a major cloud provider, you are exposed. Here's what every Montreal SMB needs to know:
+
+🔴 The Illusion of Safety: Single sign-on makes employee onboarding easy, but it also creates a single, high-value choke point for threat actors.
+⚠️ Cross-Tenant Blind Spots: Attackers are bypassing traditional perimeters by exploiting trust relationships between cloud tenants.
+🔐 Misconfigured Permissions: A single forgotten admin permission or weak tenant boundary is all it takes to compromise your entire environment.
+🛡️ Beyond the Password: MFA alone will not stop sophisticated authorization attacks that leverage native cloud features against you.
+
+Security hardening is no longer just about patching operating systems—it requires continuous auditing of identity provider trust boundaries and access controls. If your infrastructure hasn't been thoroughly reviewed for cross-tenant risks this quarter, your business is operating on borrowed time.
+
+Read our latest breakdown on how the Foxit breach exposes modern SSO flaws, and learn how to protect your organization: https://skycoresolutions.com/blog/foxit-breach-montreal-snb-security.html
+
+#SkyCoreSolutions #CyberSecurity #CloudSecurity #SingleSignOn #SSO #SecurityHardening #ITConsulting #MontrealIT #InfoSec #CloudMigration #InfrastructureRevamp #SMBTech #CyberAttack #IdentityManagement #TechNews #MontrealBusiness #ITSupport
+
+🔗 Read the full article: https://skycoresolutions.com/blog/foxit-breach-montreal-snb-security.html</description>
+      <category>Security Hardening</category>
+      <media:content url="https://images.pexels.com/photos/1181335/pexels-photo-1181335.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;fit=crop&amp;h=450" medium="image"/>
+    </item>
+
+    <item>
       <title>When GitHub Actions Fails: The CI/CD Blind Spot Costing Companies Millions</title>
       <link>https://skycoresolutions.com/blog/github-actions-breach-montreal-devops-security.html</link>
       <guid isPermaLink="true">https://skycoresolutions.com/blog/github-actions-breach-montreal-devops-security.html</guid>
